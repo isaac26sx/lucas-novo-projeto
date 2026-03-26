@@ -1,0 +1,15 @@
+:root{
+    --cor-principal:#ffffff;
+    --cor-secundaria:#fe0000;
+    --botao-azul:#104d96;
+    --cor-de-fundo:#000000;
+}
+
+body{
+    background-color:var(--cor-de-fundo);
+    color:var(--cor-principal);
+}
+
+.principal{
+    background-image: url("Background.png");
+}
